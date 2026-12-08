@@ -1,0 +1,6 @@
+@SMT_Lab10_HostAddress = http://localhost:5169
+
+GET {{SMT_Lab10_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
